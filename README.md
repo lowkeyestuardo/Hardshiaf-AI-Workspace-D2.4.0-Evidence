@@ -18,7 +18,7 @@ Las capturas se generaron con la plataforma Qt `windows` real, en un **perfil QA
 
 El código fuente completo, la documentación (`docs/D2_4_0_*.md`), los scripts de prueba y publicación, el manifiesto SHA-256 (`D2_4_0_SHA256_MANIFEST.txt`), la verificación de publicación y los índices están en el **Gist secreto** de la entrega:
 
-- <https://gist.github.com/lowkeyestuardo/GIST_ID_PENDIENTE>
+- <https://gist.github.com/lowkeyestuardo/2dac9ec6a66c7160b76548e4eb775da6>
 
 Empieza por `D2_4_0_README_START_HERE.md` dentro del Gist. El Gist incluye `D2_4_0_GIST_PUBLICATION_INDEX.txt` (mapa nombre plano → ruta original) y `D2_4_0_GIST_EXACT_BYTES_RECOVERY.json` (recuperación exacta de los archivos CRLF normalizados a LF por GitHub).
 
